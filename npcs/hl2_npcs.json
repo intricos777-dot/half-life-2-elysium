@@ -1,0 +1,19 @@
+{
+  "game": "Half-Life 2",
+  "npcs": [
+    { "id": "gordon_freeman", "name": "Gordon Freeman", "role": "protagonist", "faction": "resistance", "voice": "silent", "health": 100, "weapons": ["crowbar", "pistol", "mp7", "shotgun", "pulse_rifle", "rpg", "crossbow", "gravity_gun"] },
+    { "id": "alex_vance", "name": "Alyx Vance", "role": "ally", "faction": "resistance", "voice": "warm", "health": 100, "weapons": ["pistol"] },
+    { "id": "eli_vance", "name": "Eli Vance", "role": "ally", "faction": "resistance", "voice": "wise", "health": 100, "weapons": [] },
+    { "id": "isaac_kleiner", "name": "Dr. Isaac Kleiner", "role": "support", "faction": "resistance", "voice": "nervous", "health": 50, "weapons": [] },
+    { "id": "metrocop", "name": "Metrocop", "role": "enemy", "faction": "combine", "voice": "authoritarian", "health": 80, "weapons": ["pistol", "stun_baton"] },
+    { "id": "combine_soldier", "name": "Combine Soldier", "role": "enemy", "faction": "combine", "voice": "radio", "health": 100, "weapons": ["pulse_rifle", "grenade"] },
+    { "id": "scanner", "name": "Scanner", "role": "enemy", "faction": "combine", "voice": "beep", "health": 30, "weapons": ["camera"] },
+    { "id": "strider", "name": "Strider", "role": "boss", "faction": "combine", "voice": "mechanical", "health": 500, "weapons": ["pulse_cannon"] },
+    { "id": "gunship", "name": "Gunship", "role": "enemy", "faction": "combine", "voice": "mechanical", "health": 200, "weapons": ["pulse_cannon"] },
+    { "id": "headcrab_zombie", "name": "Headcrab Zombie", "role": "enemy", "faction": "xen", "voice": "groan", "health": 100, "weapons": ["claw"] },
+    { "id": "fast_zombie", "name": "Fast Zombie", "role": "enemy", "faction": "xen", "voice": "screech", "health": 80, "weapons": ["claw", "leap"] },
+    { "id": "poison_zombie", "name": "Poison Zombie", "role": "enemy", "faction": "xen", "voice": "groan", "health": 150, "weapons": ["claw", "poison"] },
+    { "id": "antlion", "name": "Antlion", "role": "enemy", "faction": "xen", "voice": "click", "health": 50, "weapons": ["bite"] },
+    { "id": "antlion_guard", "name": "Antlion Guard", "role": "boss", "faction": "xen", "voice": "roar", "health": 500, "weapons": ["charge", "bite"] }
+  ]
+}

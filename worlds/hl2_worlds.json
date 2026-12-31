@@ -1,0 +1,76 @@
+{
+  "game": "Half-Life 2",
+  "engine": "Twilight Elysium",
+  "worlds": [
+    {
+      "id": "city_17",
+      "name": "City 17",
+      "type": "urban",
+      "mood": "oppressive",
+      "description": "The Combine-controlled City 17. Gordon Freeman returns after 20 years.",
+      "npcs": ["metrocop", "alex_vance"],
+      "monsters": ["scanner"],
+      "items": ["city_17_suitcase", "supply_crate"],
+      "structures": ["city17_building", "ration_dispenser", "teleporter"],
+      "sky": [100, 100, 120],
+      "ground": [60, 60, 70],
+      "fog": 60
+    },
+    {
+      "id": "the_citadel",
+      "name": "The Citadel",
+      "type": "citadel",
+      "mood": "alien_tech",
+      "description": "The Combine Citadel. The heart of the Combine's control over Earth.",
+      "npcs": ["combine_soldier", "eli_vance"],
+      "monsters": ["strider", "gunship", "dropship"],
+      "items": ["gravity_gun", "supply_crate"],
+      "structures": ["citadel", "rebel_base"],
+      "sky": [0, 50, 100],
+      "ground": [200, 200, 220],
+      "fog": 30
+    },
+    {
+      "id": "ravenholm",
+      "name": "Ravenholm",
+      "type": "town",
+      "mood": "horror",
+      "description": "The ghost town of Ravenholm. Infested with headcrab zombies.",
+      "npcs": [],
+      "monsters": ["headcrab_zombie", "fast_zombie", "poison_zombie", "antlion"],
+      "items": ["gravity_gun", "shotgun"],
+      "structures": [],
+      "sky": [30, 20, 30],
+      "ground": [40, 30, 30],
+      "fog": 90
+    },
+    {
+      "id": "white_forest",
+      "name": "White Forest",
+      "type": "wilderness",
+      "mood": "natural",
+      "description": "The White Forest rebel base. The last stand against the Combine.",
+      "npcs": ["alex_vance", "isaac_kleiner"],
+      "monsters": ["antlion", "antlion_guard"],
+      "items": ["supply_crate"],
+      "structures": ["rebel_base"],
+      "sky": [100, 150, 200],
+      "ground": [30, 80, 40],
+      "fog": 50
+    },
+    {
+      "id": "nova_prospekt",
+      "name": "Nova Prospekt",
+      "type": "prison",
+      "mood": "sterile",
+      "description": "The Combine prison facility. Where the Resistance is held captive.",
+      "npcs": ["combine_soldier", "metrocop"],
+      "monsters": ["antlion_guard", "strider"],
+      "items": ["gravity_gun"],
+      "structures": ["city17_building"],
+      "sky": [80, 80, 100],
+      "ground": [100, 100, 110],
+      "fog": 40
+    }
+  ]
+}

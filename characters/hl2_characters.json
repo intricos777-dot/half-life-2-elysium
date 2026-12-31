@@ -1,0 +1,22 @@
+{
+  "game": "Half-Life 2",
+  "engine": "Twilight Elysium",
+  "characters": [
+    {"id": "gordon_freeman_hl2", "name": "Gordon Freeman", "type": "player", "height": 1.8, "width": 0.4, "depth": 0.25, "model_type": "NPC_GORDON_FREEMAN", "era": "HL2", "weapon": "gravity_gun", "health": 100},
+    {"id": "alex_vance", "name": "Alyx Vance", "type": "npc", "height": 1.7, "width": 0.4, "depth": 0.25, "model_type": "NPC_ALEX_VANCE", "era": "HL2", "weapon": "pistol", "health": 80},
+    {"id": "eli_vance", "name": "Eli Vance", "type": "npc", "height": 1.85, "width": 0.5, "depth": 0.35, "model_type": "NPC_ELI_VANCE", "era": "HL2", "weapon": "none", "health": 60},
+    {"id": "isaac_kleiner", "name": "Dr. Isaac Kleiner", "type": "npc", "height": 1.7, "width": 0.4, "depth": 0.25, "model_type": "NPC_ISAAC_KLEINER_HL2", "era": "HL2", "weapon": "none", "health": 50},
+    {"id": "combine_soldier", "name": "Combine Soldier", "type": "enemy", "height": 1.9, "width": 0.5, "depth": 0.4, "model_type": "NPC_COMBINE_SOLDIER", "era": "HL2", "weapon": "ar2", "health": 100},
+    {"id": "metrocop", "name": "Metrocop", "type": "enemy", "height": 1.8, "width": 0.45, "depth": 0.35, "model_type": "NPC_METROCOP", "era": "HL2", "weapon": "stunstick", "health": 80},
+    {"id": "stalker", "name": "Stalker", "type": "enemy", "height": 2.0, "width": 0.6, "depth": 0.6, "model_type": "NPC_STALKER", "era": "HL2", "weapon": "none", "health": 150},
+    {"id": "headcrab_zombie", "name": "Headcrab Zombie", "type": "enemy", "height": 1.9, "width": 0.7, "depth": 0.7, "model_type": "MONSTER_HEADCRAB_ZOMBIE", "era": "HL2", "weapon": "none", "health": 50},
+    {"id": "fast_zombie", "name": "Fast Zombie", "type": "enemy", "height": 2.2, "width": 0.6, "depth": 0.6, "model_type": "MONSTER_FAST_ZOMBIE", "era": "HL2", "weapon": "none", "health": 40},
+    {"id": "poison_zombie", "name": "Poison Zombie", "type": "enemy", "height": 2.3, "width": 0.8, "depth": 0.8, "model_type": "MONSTER_POISON_ZOMBIE", "era": "HL2", "weapon": "poison", "health": 250},
+    {"id": "antlion", "name": "Antlion", "type": "enemy", "height": 2.5, "width": 1.5, "depth": 1.5, "model_type": "MONSTER_ANTILION", "era": "HL2", "weapon": "none", "health": 30},
+    {"id": "antlion_guard", "name": "Antlion Guard", "type": "enemy", "height": 3.0, "width": 2.0, "depth": 2.0, "model_type": "MONSTER_ANTILION_GUARD", "era": "HL2", "weapon": "charge", "health": 500},
+    {"id": "strider", "name": "Strider", "type": "boss", "height": 15.0, "width": 6.0, "depth": 6.0, "model_type": "MONSTER_STRIDER", "era": "HL2", "weapon": "pulse", "health": 10000},
+    {"id": "gunship", "name": "Gunship", "type": "enemy", "height": 6.0, "width": 5.0, "depth": 8.0, "model_type": "MONSTER_GUNSHIP", "era": "HL2", "weapon": "pulse", "health": 300},
+    {"id": "dropship", "name": "Dropship", "type": "enemy", "height": 8.0, "width": 6.0, "depth": 10.0, "model_type": "MONSTER_DROPSHIP", "era": "HL2", "weapon": "none", "health": 200},
+    {"id": "scanner", "name": "Scanner", "type": "enemy", "height": 0.5, "width": 0.4, "depth": 0.4, "model_type": "MONSTER_SCANNER", "era": "HL2", "weapon": "none", "health": 10}
+  ]
+}
